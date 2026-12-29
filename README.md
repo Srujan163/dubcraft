@@ -1,4 +1,4 @@
-# DubVerse Studio — Automated Video Dubbing System
+# DubCraft — Automated Video Dubbing System
 
 Dubs any YouTube video (any language) into natural-sounding English, preserving original timing and energy.
 

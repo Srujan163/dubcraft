@@ -36,6 +36,8 @@ python dub.py --url "..." --voice en-US-JennyNeural
 # Use a smaller/faster model (less accurate)
 python dub.py --url "..." --model medium
 
+> CPU-only machine? Use `--model small` or `--model medium` — the default `large-v3-turbo` is slow without a GPU.
+
 # Preserve background music (requires: pip install demucs)
 python dub.py --url "..." --keep-bgm
 
